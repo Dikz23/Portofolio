@@ -6,17 +6,17 @@ function Roadmap() {
 
   const educationRoadmap = [
     {
-      period: "2023 - Sekarang",
+      period: "2024 - Sekarang",
       title: "Teknik Informatika (S1)",
       institution: "Universitas Pamulang",
       description: "Aktif mendalami pengembangan web, pemrograman berbasis objek, algoritma, serta struktur basis data.",
       status: "Sedang Berkuliah",
     },
     {
-      period: "2020 - 2023",
-      title: "Sekolah Menengah Atas / Kejuruan",
-      institution: "Pendidikan Menengah",
-      description: "Mempelajari dasar-dasar teknologi, logika pemrograman, serta aktif dalam eksplorasi komputer.",
+      period: "2021 - 2024",
+      title: "Teknik Informatika",
+      institution: "SMKN 10 KAB TANGERANG",
+      description: "Mempelajari dasar-dasar teknologi, Membangun Website, Serta Mendesain Sebuah Aplikasi.",
       status: "Lulus",
     },
   ];
