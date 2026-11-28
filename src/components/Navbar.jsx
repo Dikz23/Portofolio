@@ -71,9 +71,9 @@ function Navbar() {
           onClick={() => handleNavClick("#hero")}
           className="text-base md:text-lg font-semibold tracking-wider text-white hover:text-neutral-400 transition-colors pl-2"
         >
-          AndikaSeptaNugraha<span className="text-neutral-400">.</span>
+          Andkas.n<span className="text-neutral-400">.</span>
         </a>
-
+{/*ubah nama*/}
         <div className="hidden md:flex items-center space-x-1 pr-1">
           {navLinks.map((link, index) => {
             const isActive = activeNav === link.href;
